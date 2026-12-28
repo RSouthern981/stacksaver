@@ -19,10 +19,10 @@
     "setupDifficulty": "Easy (1-Click Templates Available)",
     "setupTimeMinutes": 10,
     "githubStats": {
-      "stars": 214846,
-      "forks": 61920,
-      "openIssues": 1139,
-      "lastCommit": "2026-12-21",
+      "stars": 215822,
+      "forks": 62029,
+      "openIssues": 1241,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v1.78.0"
     },
     "vpsRequirements": {
@@ -83,10 +83,10 @@
     "setupDifficulty": "Easy (1-Line Install Script)",
     "setupTimeMinutes": 5,
     "githubStats": {
-      "stars": 68520,
-      "forks": 6318,
-      "openIssues": 31,
-      "lastCommit": "2026-12-21",
+      "stars": 68793,
+      "forks": 6356,
+      "openIssues": 48,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v4.0.0-beta.380"
     },
     "vpsRequirements": {
@@ -146,10 +146,10 @@
     "setupDifficulty": "Moderate (Multi-Container Docker Stack)",
     "setupTimeMinutes": 20,
     "githubStats": {
-      "stars": 116262,
-      "forks": 14786,
-      "openIssues": 1533,
-      "lastCommit": "2026-12-21",
+      "stars": 116550,
+      "forks": 14828,
+      "openIssues": 1648,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v1.220.0"
     },
     "vpsRequirements": {
@@ -209,10 +209,10 @@
     "setupDifficulty": "Easy (Docker Compose)",
     "setupTimeMinutes": 15,
     "githubStats": {
-      "stars": 30188,
-      "forks": 1975,
-      "openIssues": 52,
-      "lastCommit": "2026-12-21",
+      "stars": 30250,
+      "forks": 1992,
+      "openIssues": 59,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v2.1.4"
     },
     "vpsRequirements": {
@@ -272,10 +272,10 @@
     "setupDifficulty": "Easy (Single Container + Postgres)",
     "setupTimeMinutes": 8,
     "githubStats": {
-      "stars": 40923,
-      "forks": 8888,
-      "openIssues": 170,
-      "lastCommit": "2026-12-19",
+      "stars": 41105,
+      "forks": 8943,
+      "openIssues": 212,
+      "lastCommit": "2026-12-24",
       "latestRelease": "v2.16.0"
     },
     "vpsRequirements": {
@@ -334,10 +334,10 @@
     "setupDifficulty": "Advanced (Heavy Stack with ClickHouse & Kafka)",
     "setupTimeMinutes": 30,
     "githubStats": {
-      "stars": 41687,
-      "forks": 3851,
-      "openIssues": 2959,
-      "lastCommit": "2026-12-19",
+      "stars": 41812,
+      "forks": 3891,
+      "openIssues": 2895,
+      "lastCommit": "2026-12-22",
       "latestRelease": "latest"
     },
     "vpsRequirements": {
@@ -395,10 +395,10 @@
     "setupDifficulty": "Easy (Docker Compose)",
     "setupTimeMinutes": 10,
     "githubStats": {
-      "stars": 123356,
-      "forks": 8005,
-      "openIssues": 647,
-      "lastCommit": "2026-12-21",
+      "stars": 124594,
+      "forks": 8130,
+      "openIssues": 677,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v1.126.0"
     },
     "vpsRequirements": {
@@ -458,10 +458,10 @@
     "setupDifficulty": "Easy (1-Click DigitalOcean/Hostinger Image)",
     "setupTimeMinutes": 10,
     "githubStats": {
-      "stars": 56070,
-      "forks": 12103,
-      "openIssues": 384,
-      "lastCommit": "2026-12-21",
+      "stars": 56107,
+      "forks": 12097,
+      "openIssues": 402,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v5.112.0"
     },
     "vpsRequirements": {
@@ -520,10 +520,10 @@
     "setupDifficulty": "Easy (Single Go Binary + Postgres)",
     "setupTimeMinutes": 8,
     "githubStats": {
-      "stars": 24786,
-      "forks": 2920,
-      "openIssues": 77,
-      "lastCommit": "2026-12-19",
+      "stars": 24891,
+      "forks": 2941,
+      "openIssues": 68,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v4.1.0"
     },
     "vpsRequirements": {
@@ -581,10 +581,10 @@
     "setupDifficulty": "Easy (Single Docker Container)",
     "setupTimeMinutes": 5,
     "githubStats": {
-      "stars": 65772,
-      "forks": 5163,
-      "openIssues": 243,
-      "lastCommit": "2026-12-19",
+      "stars": 65862,
+      "forks": 5199,
+      "openIssues": 217,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v0.262.0"
     },
     "vpsRequirements": {
@@ -643,10 +643,10 @@
     "setupDifficulty": "Moderate (Rails + Sidekiq + Postgres + Redis)",
     "setupTimeMinutes": 15,
     "githubStats": {
-      "stars": 41736,
-      "forks": 10202,
-      "openIssues": 1721,
-      "lastCommit": "2026-12-18",
+      "stars": 42045,
+      "forks": 10271,
+      "openIssues": 1753,
+      "lastCommit": "2026-12-25",
       "latestRelease": "v3.16.0"
     },
     "vpsRequirements": {
@@ -705,10 +705,10 @@
     "setupDifficulty": "Easy (Docker Compose)",
     "setupTimeMinutes": 10,
     "githubStats": {
-      "stars": 62504,
-      "forks": 10523,
-      "openIssues": 179,
-      "lastCommit": "2026-12-21",
+      "stars": 62868,
+      "forks": 10604,
+      "openIssues": 193,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v0.42.0"
     },
     "vpsRequirements": {
@@ -767,10 +767,10 @@
     "setupDifficulty": "Moderate (Requires OIDC/Google/Slack Auth Config)",
     "setupTimeMinutes": 20,
     "githubStats": {
-      "stars": 41615,
-      "forks": 3730,
-      "openIssues": 62,
-      "lastCommit": "2026-12-21",
+      "stars": 41714,
+      "forks": 3753,
+      "openIssues": 65,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v0.82.0"
     },
     "vpsRequirements": {
@@ -829,10 +829,10 @@
     "setupDifficulty": "Easy (Official Install CLI)",
     "setupTimeMinutes": 10,
     "githubStats": {
-      "stars": 64487,
-      "forks": 6788,
-      "openIssues": 1347,
-      "lastCommit": "2026-12-21",
+      "stars": 64763,
+      "forks": 6842,
+      "openIssues": 1407,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v0.25.0"
     },
     "vpsRequirements": {
@@ -891,10 +891,10 @@
     "setupDifficulty": "Moderate (Requires Google/Microsoft Calendar API Keys)",
     "setupTimeMinutes": 20,
     "githubStats": {
-      "stars": 50988,
-      "forks": 15974,
-      "openIssues": 1766,
-      "lastCommit": "2026-11-13",
+      "stars": 51155,
+      "forks": 16038,
+      "openIssues": 1789,
+      "lastCommit": "2026-12-25",
       "latestRelease": "v4.9.0"
     },
     "vpsRequirements": {
@@ -952,10 +952,10 @@
     "setupDifficulty": "Easy (Docker + Postgres + SMTP)",
     "setupTimeMinutes": 12,
     "githubStats": {
-      "stars": 16163,
-      "forks": 3641,
-      "openIssues": 277,
-      "lastCommit": "2026-12-21",
+      "stars": 16212,
+      "forks": 3658,
+      "openIssues": 291,
+      "lastCommit": "2026-12-24",
       "latestRelease": "v1.10.0"
     },
     "vpsRequirements": {
@@ -1014,10 +1014,10 @@
     "setupDifficulty": "Easy (Single Ultra-Light Container)",
     "setupTimeMinutes": 5,
     "githubStats": {
-      "stars": 72990,
-      "forks": 3664,
-      "openIssues": 55,
-      "lastCommit": "2026-12-20",
+      "stars": 73441,
+      "forks": 3706,
+      "openIssues": 60,
+      "lastCommit": "2026-12-27",
       "latestRelease": "1.33.2"
     },
     "vpsRequirements": {
@@ -1076,10 +1076,10 @@
     "setupDifficulty": "Easy (Single Command)",
     "setupTimeMinutes": 3,
     "githubStats": {
-      "stars": 95771,
-      "forks": 9004,
-      "openIssues": 895,
-      "lastCommit": "2026-12-21",
+      "stars": 96012,
+      "forks": 9008,
+      "openIssues": 904,
+      "lastCommit": "2026-12-28",
       "latestRelease": "1.23.16"
     },
     "vpsRequirements": {
@@ -1137,10 +1137,10 @@
     "setupDifficulty": "Easy (Single Binary / Docker)",
     "setupTimeMinutes": 5,
     "githubStats": {
-      "stars": 60276,
+      "stars": 60354,
       "forks": 2828,
-      "openIssues": 322,
-      "lastCommit": "2026-12-21",
+      "openIssues": 324,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v1.12.0"
     },
     "vpsRequirements": {
@@ -1199,10 +1199,10 @@
     "setupDifficulty": "Easy (All-in-One Docker Installer)",
     "setupTimeMinutes": 15,
     "githubStats": {
-      "stars": 37940,
-      "forks": 5508,
-      "openIssues": 2837,
-      "lastCommit": "2026-12-21",
+      "stars": 38076,
+      "forks": 5555,
+      "openIssues": 2928,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v30.0.4"
     },
     "vpsRequirements": {
@@ -1260,10 +1260,10 @@
     "setupDifficulty": "Easy (Docker Compose)",
     "setupTimeMinutes": 12,
     "githubStats": {
-      "stars": 39888,
-      "forks": 9174,
-      "openIssues": 1176,
-      "lastCommit": "2026-12-21",
+      "stars": 39980,
+      "forks": 9207,
+      "openIssues": 1210,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v10.4.0"
     },
     "vpsRequirements": {
@@ -1322,10 +1322,10 @@
     "setupDifficulty": "Moderate (Builder + Viewer + Postgres + S3)",
     "setupTimeMinutes": 18,
     "githubStats": {
-      "stars": 10773,
-      "forks": 3281,
-      "openIssues": 31,
-      "lastCommit": "2026-12-21",
+      "stars": 10796,
+      "forks": 3283,
+      "openIssues": 11,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v3.2.0"
     },
     "vpsRequirements": {
@@ -1384,10 +1384,10 @@
     "setupDifficulty": "Easy (Single JVM Container + Postgres)",
     "setupTimeMinutes": 8,
     "githubStats": {
-      "stars": 51039,
-      "forks": 7152,
-      "openIssues": 4732,
-      "lastCommit": "2026-12-21",
+      "stars": 51162,
+      "forks": 7183,
+      "openIssues": 4801,
+      "lastCommit": "2026-12-28",
       "latestRelease": "v0.52.4"
     },
     "vpsRequirements": {
@@ -1445,10 +1445,10 @@
     "setupDifficulty": "Easy (Docker Compose)",
     "setupTimeMinutes": 10,
     "githubStats": {
-      "stars": 63665,
-      "forks": 4586,
-      "openIssues": 945,
-      "lastCommit": "2026-12-21",
+      "stars": 63863,
+      "forks": 4615,
+      "openIssues": 910,
+      "lastCommit": "2026-12-28",
       "latestRelease": "2.4.0"
     },
     "vpsRequirements": {
